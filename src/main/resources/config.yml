@@ -1,0 +1,118 @@
+# MobStats 配置檔案
+# 調整每種怪物的血量倍率與傷害倍率
+
+# 怪物設定
+# 格式:
+#   怪物類型:
+#     health: 血量倍率 (1.0 = 原版, 2.0 = 兩倍血量)
+#     damage: 傷害倍率 (1.0 = 原版, 2.0 = 兩倍傷害)
+
+mobs:
+  ZOMBIE:
+    health: 1.0
+    damage: 1.0
+  SKELETON:
+    health: 1.0
+    damage: 1.0
+  CREEPER:
+    health: 1.0
+    damage: 1.0
+  SPIDER:
+    health: 1.0
+    damage: 1.0
+  ENDERMAN:
+    health: 1.0
+    damage: 1.0
+  WITCH:
+    health: 1.0
+    damage: 1.0
+  BLAZE:
+    health: 1.0
+    damage: 1.0
+  GHAST:
+    health: 1.0
+    damage: 1.0
+  WITHER_SKELETON:
+    health: 1.0
+    damage: 1.0
+  PHANTOM:
+    health: 1.0
+    damage: 1.0
+  DROWNED:
+    health: 1.0
+    damage: 1.0
+  HUSK:
+    health: 1.0
+    damage: 1.0
+  STRAY:
+    health: 1.0
+    damage: 1.0
+  PILLAGER:
+    health: 1.0
+    damage: 1.0
+  VINDICATOR:
+    health: 1.0
+    damage: 1.0
+  RAVAGER:
+    health: 1.0
+    damage: 1.0
+  EVOKER:
+    health: 1.0
+    damage: 1.0
+  VEX:
+    health: 1.0
+    damage: 1.0
+  WARDEN:
+    health: 1.0
+    damage: 1.0
+  PIGLIN:
+    health: 1.0
+    damage: 1.0
+  PIGLIN_BRUTE:
+    health: 1.0
+    damage: 1.0
+  HOGLIN:
+    health: 1.0
+    damage: 1.0
+  ZOGLIN:
+    health: 1.0
+    damage: 1.0
+  ZOMBIFIED_PIGLIN:
+    health: 1.0
+    damage: 1.0
+  MAGMA_CUBE:
+    health: 1.0
+    damage: 1.0
+  SLIME:
+    health: 1.0
+    damage: 1.0
+  SILVERFISH:
+    health: 1.0
+    damage: 1.0
+  ENDERMITE:
+    health: 1.0
+    damage: 1.0
+  CAVE_SPIDER:
+    health: 1.0
+    damage: 1.0
+  GUARDIAN:
+    health: 1.0
+    damage: 1.0
+  ELDER_GUARDIAN:
+    health: 1.0
+    damage: 1.0
+  SHULKER:
+    health: 1.0
+    damage: 1.0
+  WITHER:
+    health: 1.0
+    damage: 1.0
+  ENDER_DRAGON:
+    health: 1.0
+    damage: 1.0
+  BREEZE:
+    health: 1.0
+    damage: 1.0
+  BOGGED:
+    health: 1.0
+    damage: 1.0
